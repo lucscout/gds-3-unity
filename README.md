@@ -1,18 +1,14 @@
-# Game Dev Study: Prototype 3
-This is a simple recreation of the board game Quarto in Unity that was actually meant to be a fully-fleshed out project but it turned out to be just a study subject for online gaming and networking.
+# Gamedev Study 3: Multiplayer Turn-based
+Simple recreation of the board game Quarto in Unity, built as a study subject for online turn-based gaming, relay servers, and networking.
 
-![Prototype Image](https://github.com/lcscout/GDSTD-Prototype-3/blob/main/thumbnail.png "Prototype Image")
+![Prototype Image](thumbnail.png)
 
-If you'd like to know more about the project and the development process, check it's [page on my website](https://lucascoutinho.dev/projects/gdstd3).
+If you'd like to know more about the project and the development process, check its [page on my website](https://lucascoutinho.dev/projects/gds3).
 
-## Download
-Since I shut down the game server I don't see a point in publishing a demo/release, but you can build it from a clone and play on your own server.
-
-## Credits
-I mainly used [LRM](https://github.com/Derek-R-S/Light-Reflective-Mirror) with Mirror for multiplayer and I have to say I truly enjoyed it.
-
-## Requirements
-This project requires Unity3D (2020.3+) to build and run. Clone this repository and open the "Quarto" folder in Unity.
+## Running the Project
+Since the dedicated relay server was shut down, there is no pre-built demo release, but you can clone the repository, build it in Unity (2020.3+), and run it on your own server. Open the "Quarto" folder in Unity.
 
 ## Credits
-Created, designed, and developed by [Lucas Coutinho](https://lucascoutinho.dev). Open sourced under the [MIT](https://github.com/lcscout/gdstd-3-unity/blob/main/LICENSE) license ❤️.
+- Networking built with [Mirror](https://assetstore.unity.com/packages/tools/network/mirror-129321) and [Light Reflective Mirror (LRM)](https://github.com/Derek-R-S/Light-Reflective-Mirror).
+
+Created, designed, and developed by [Lucas Coutinho](https://lucascoutinho.dev). Open sourced under the [MIT](LICENSE) license ❤️.
