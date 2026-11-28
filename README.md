@@ -10,5 +10,3 @@ Since the dedicated relay server was shut down, there is no pre-built demo relea
 
 ## Credits
 - Networking built with [Mirror](https://assetstore.unity.com/packages/tools/network/mirror-129321) and [Light Reflective Mirror (LRM)](https://github.com/Derek-R-S/Light-Reflective-Mirror).
-
-Created, designed, and developed by [Lucas Coutinho](https://lucascoutinho.dev). Open sourced under the [MIT](LICENSE) license ❤️.
