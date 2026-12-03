@@ -3,7 +3,7 @@ Simple recreation of the board game Quarto in Unity, built as a study subject fo
 
 ![Prototype Image](thumbnail.png)
 
-If you'd like to know more about the project and the development process, check its [page on my website](https://lucascoutinho.dev/projects/gds3).
+If you'd like to know more about the project and the development process, check its [page on my website](https://lucascoutinho.dev/gh/projects/gds3).
 
 ## Running the Project
 Since the dedicated relay server was shut down, there is no pre-built demo release, but you can clone the repository, build it in Unity (2020.3+), and run it on your own server. Open the "Quarto" folder in Unity.
